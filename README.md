@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm KK 👋
 
-<!--
-**a0927929980-dot/a0927929980-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an open-source learner interested in responsible AI, Python,
+C/C++, embedded systems, and computer vision.
 
-Here are some ideas to get you started:
+- 🌱 Learning through real open-source contributions
+- 🔭 Currently exploring AI evaluation and guardrail testing
+- 🛠 Working with Python, C/C++, Git, and embedded development
+- 🤝 Open to beginner-friendly collaboration and code review
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Open-source contributions
+
+- [wandb/rai-toolkit #17](https://github.com/wandb/rai-toolkit/pull/17)
+  — Added behavioral-refusal handling and regression tests for GroundednessScorer.
